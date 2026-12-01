@@ -2,7 +2,7 @@
 
 Android sample application built with Megalodonte's native UI components. It lets you add, mark or unmark, and remove daily habits. Habits are stored on the device; their completion status resets when the app starts on a different local date.
 
-The app uses Java screens and Megalodonte's Android bridge. It does not use a WebView. The [Android JSONC guide](https://github.com/eliezer-dev-software-enginner/megalodonte-android/blob/main/docs/JSONC_ANDROID.md) documents the bridge's JSONC support, although this sample builds its screens in Java.
+The app uses Java screens and Megalodonte's Android bridge. It does not use a WebView.
 
 ## Requirements and build
 
@@ -29,4 +29,4 @@ The project was generated with `megalodonte-cli --platform android --mode native
 
 ## License
 
-No license file is included in this repository. Confirm licensing terms with the project maintainer before reuse.
+This project is licensed under the [MIT License](LICENSE).
